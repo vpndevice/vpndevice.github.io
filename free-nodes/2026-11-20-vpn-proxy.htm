@@ -285,24 +285,14 @@ sudo </span><span><span class="hljs-built_in">cp</span></span><span> v2ray_updat
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 的协议插件与加密方式如何搭配使用？</h5></div>
+    <div class="panel-body">
+        协议插件可增强抗封锁能力，加密方式确保数据安全。合理搭配可模拟正常流量特征，同时保障传输安全，有助于在封锁严格环境下维持节点可用性和稳定连接。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Hysteria2 的多路复用功能有哪些好处？</h5></div>
     <div class="panel-body">
         多路复用允许多个短连接共享同一 QUIC 通道，减少握手延迟和资源消耗。在高并发或频繁短连接场景下，能显著提升吞吐量和稳定性，尤其适合游戏或即时通讯应用。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray QUIC 传输适合什么网络环境？</h5></div>
-    <div class="panel-body">
-        QUIC 基于 UDP 支持多路复用和零握手，降低延迟，提高吞吐量。适合高丢包、不稳定网络环境，可保证视频、游戏和即时通讯流量的稳定性和流畅体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Nekobox 是否支持跨客户端节点管理？</h5></div>
-    <div class="panel-body">
-        支持。Nekobox 可以独立管理 Shadowsocks、Clash 等客户端节点，互不干扰。结合策略组，可实现多客户端流量分流和网络优化，提高节点管理效率和使用便利性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 配置如何提高节点隐蔽性？</h5></div>
-    <div class="panel-body">
-        通过选择合适协议和混淆方式，将流量伪装成正常 HTTPS 或 HTTP 数据。可降低被 DPI 检测和封锁的风险，提高节点长期稳定性和科学上网体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Shadowrocket 的分流规则如何支持视频加速？</h5></div>
@@ -310,24 +300,34 @@ sudo </span><span><span class="hljs-built_in">cp</span></span><span> v2ray_updat
         通过分流规则，将流媒体域名匹配到高速节点，其他网站走普通节点。这样可以保证视频播放流畅，同时节约带宽资源，提高整体网络效率和体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray QUIC 传输适合什么网络环境？</h5></div>
+    <div class="panel-body">
+        QUIC 基于 UDP 支持多路复用和零握手，降低延迟，提高吞吐量。适合高丢包、不稳定网络环境，可保证视频、游戏和即时通讯流量的稳定性和流畅体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 的混淆插件如何增强隐蔽性？</h5></div>
     <div class="panel-body">
         混淆插件可模拟正常协议特征，如 HTTP 或 TLS 流量，使 SSR 流量难以被检测。合理选择混淆方式和协议，可提升在高封锁环境下的长期稳定性和安全性。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>SSR 的协议插件与加密方式如何搭配使用？</h5></div>
+    <div class="panel-heading"><h5>VMess 使用 AEAD 加密的优势是什么？</h5></div>
     <div class="panel-body">
-        协议插件可增强抗封锁能力，加密方式确保数据安全。合理搭配可模拟正常流量特征，同时保障传输安全，有助于在封锁严格环境下维持节点可用性和稳定连接。<hr />    </div>
+        AEAD 加密提供更强的安全性和抗重放攻击能力，同时隐藏流量特征，降低被 DPI 检测风险。在高封锁环境下使用，可提升连接稳定性和长期可用性。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>SSR 配置如何提高节点隐蔽性？</h5></div>
+    <div class="panel-body">
+        通过选择合适协议和混淆方式，将流量伪装成正常 HTTPS 或 HTTP 数据。可降低被 DPI 检测和封锁的风险，提高节点长期稳定性和科学上网体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Nekobox 是否支持跨客户端节点管理？</h5></div>
+    <div class="panel-body">
+        支持。Nekobox 可以独立管理 Shadowsocks、Clash 等客户端节点，互不干扰。结合策略组，可实现多客户端流量分流和网络优化，提高节点管理效率和使用便利性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 如何实现分应用代理？</h5></div>
     <div class="panel-body">
         Clash 可通过策略组和规则文件按应用分流，将特定应用的流量转发到指定节点。例如游戏走低延迟节点，网页浏览走普通节点，实现高效分流和优化网络速度。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>VMess 使用 AEAD 加密的优势是什么？</h5></div>
-    <div class="panel-body">
-        AEAD 加密提供更强的安全性和抗重放攻击能力，同时隐藏流量特征，降低被 DPI 检测风险。在高封锁环境下使用，可提升连接稳定性和长期可用性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Clash 的 ACL4SSR 规则与 Rule Provider 有何区别？</h5></div>
@@ -380,16 +380,16 @@ sudo </span><span><span class="hljs-built_in">cp</span></span><span> v2ray_updat
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-10-15.htm" title="VPN设备 | 10月15日22.6M/S|免费VPN/Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点免费节点订阅分享">VPN设备 | 10月15日22.6M/S|免费VPN/Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-16-vpn-free.htm" title="VPN设备 | 11月16日18.6M/S|免费VPN/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点免费节点订阅分享">VPN设备 | 11月16日18.6M/S|免费VPN/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点/V2ray节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-17.htm" title="VPN设备 | 10月17日21.5M/S|免费VPN/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点/SSR节点/Singbox节点免费节点订阅分享">VPN设备 | 10月17日21.5M/S|免费VPN/V2ray节点/Clash节点/Shadowrocket节点/Trojan节点/SSR节点/Singbox节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-22-free-node-subscribe.htm" title="VPN设备 | 11月22日22.2M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点/Singbox节点/SSR节点免费节点订阅分享">VPN设备 | 11月22日22.2M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/Trojan节点/Singbox节点/SSR节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-11-15.htm" title="VPN设备 | 11月15日20.3M/S|免费VPN/Clash节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点/SSR节点免费节点订阅分享">VPN设备 | 11月15日20.3M/S|免费VPN/Clash节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点/SSR节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-30-vpn-free.htm" title="VPN设备 | 10月30日23M/S|免费VPN/Singbox节点/Trojan节点/Clash节点/SSR节点/V2ray节点/Shadowrocket节点免费节点订阅分享">VPN设备 | 10月30日23M/S|免费VPN/Singbox节点/Trojan节点/Clash节点/SSR节点/V2ray节点/Shadowrocket节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-11-25.htm" title="VPN设备 | 11月25日21.3M/S|免费VPN/V2ray节点/Singbox节点/Clash节点/Shadowrocket节点/Trojan节点/SSR节点免费节点订阅分享">VPN设备 | 11月25日21.3M/S|免费VPN/V2ray节点/Singbox节点/Clash节点/Shadowrocket节点/Trojan节点/SSR节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-13.htm" title="VPN设备 | 10月13日21.4M/S|免费VPN/V2ray节点/Trojan节点/SSR节点/Singbox节点/Clash节点/Shadowrocket节点免费节点订阅分享">VPN设备 | 10月13日21.4M/S|免费VPN/V2ray节点/Trojan节点/SSR节点/Singbox节点/Clash节点/Shadowrocket节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-11-11.htm" title="VPN设备 | 11月11日21.2M/S|免费VPN/Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Singbox节点免费节点订阅分享">VPN设备 | 11月11日21.2M/S|免费VPN/Shadowrocket节点/Trojan节点/SSR节点/V2ray节点/Clash节点/Singbox节点免费节点订阅分享</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/2026-11-2-free-vpn-node.htm" title="VPN设备 | 11月2日19.4M/S|免费VPN/Shadowrocket节点/Clash节点/SSR节点/Singbox节点/V2ray节点/Trojan节点免费节点订阅分享">VPN设备 | 11月2日19.4M/S|免费VPN/Shadowrocket节点/Clash节点/SSR节点/Singbox节点/V2ray节点/Trojan节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-vpn-2026-11-19.htm" title="VPN设备 | 11月19日20.8M/S|免费VPN/SSR节点/V2ray节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点免费节点订阅分享">VPN设备 | 11月19日20.8M/S|免费VPN/SSR节点/V2ray节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-25.htm" title="VPN设备 | 10月25日21.7M/S|免费VPN/SSR节点/Shadowrocket节点/Clash节点/V2ray节点/Singbox节点/Trojan节点免费节点订阅分享">VPN设备 | 10月25日21.7M/S|免费VPN/SSR节点/Shadowrocket节点/Clash节点/V2ray节点/Singbox节点/Trojan节点免费节点订阅分享</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-11-10-vpn-node.htm" title="VPN设备 | 11月10日18.9M/S|免费VPN/Shadowrocket节点/SSR节点/Singbox节点/Clash节点/Trojan节点/V2ray节点免费节点订阅分享">VPN设备 | 11月10日18.9M/S|免费VPN/Shadowrocket节点/SSR节点/Singbox节点/Clash节点/Trojan节点/V2ray节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-20-vpn-proxy.htm" title="VPN设备 | 11月20日22.3M/S|免费VPN/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点/Clash节点免费节点订阅分享">VPN设备 | 11月20日22.3M/S|免费VPN/Singbox节点/SSR节点/Shadowrocket节点/V2ray节点/Trojan节点/Clash节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-11-26-node-share.htm" title="VPN设备 | 11月26日22.6M/S|免费VPN/Singbox节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/V2ray节点免费节点订阅分享">VPN设备 | 11月26日22.6M/S|免费VPN/Singbox节点/Shadowrocket节点/SSR节点/Clash节点/Trojan节点/V2ray节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/mianfei-vpn-2026-11-29.htm" title="VPN设备 | 11月29日18.2M/S|免费VPN/V2ray节点/Clash节点/Singbox节点/Trojan节点/SSR节点/Shadowrocket节点免费节点订阅分享">VPN设备 | 11月29日18.2M/S|免费VPN/V2ray节点/Clash节点/Singbox节点/Trojan节点/SSR节点/Shadowrocket节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/top-vpn-2026-10-15.htm" title="VPN设备 | 10月15日22.6M/S|免费VPN/Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点免费节点订阅分享">VPN设备 | 10月15日22.6M/S|免费VPN/Clash节点/Shadowrocket节点/SSR节点/Trojan节点/Singbox节点/V2ray节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-11-3.htm" title="VPN设备 | 11月3日21.7M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Singbox节点/Trojan节点免费节点订阅分享">VPN设备 | 11月3日21.7M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Singbox节点/Trojan节点免费节点订阅分享</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/share-vpn-2026-10-21.htm" title="VPN设备 | 10月21日21.2M/S|免费VPN/Singbox节点/SSR节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash节点免费节点订阅分享">VPN设备 | 10月21日21.2M/S|免费VPN/Singbox节点/SSR节点/Trojan节点/Shadowrocket节点/V2ray节点/Clash节点免费节点订阅分享</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -401,7 +401,10 @@ sudo </span><span><span class="hljs-built_in">cp</span></span><span> v2ray_updat
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">22</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+                <h4><span class="badge" style="float: right;">1</span> <a href="/date/2026-12/" title="2026-12 归档">2026-12</a></h4>
+            </li>
+                        <li class="py-2">
+                <h4><span class="badge" style="float: right;">28</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
