@@ -1,4 +1,4 @@
-# VPN设备 | 12月15日18M/S|免费VPN/Shadowrocket节点/V2ray节点/Clash节点/Singbox节点/SSR节点免费节点订阅分享  更新时间 2026-12-15 10:21:30
+# VPN设备 | 12月22日19.8M/S|免费VPN/Clash节点/SSR节点/Singbox节点/V2ray节点/Shadowrocket节点免费节点订阅分享  更新时间 2026-12-22 11:37:19
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://vpndevice.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://vpndevice.github.io/uploads/2026/12/0-20261215.yaml
-- https://vpndevice.github.io/uploads/2026/12/1-20261215.yaml
-- https://vpndevice.github.io/uploads/2026/12/2-20261215.yaml
-- https://vpndevice.github.io/uploads/2026/12/3-20261215.yaml
-- https://vpndevice.github.io/uploads/2026/12/4-20261215.yaml
+- https://vpndevice.github.io/uploads/2026/12/0-20261222.yaml
+- https://vpndevice.github.io/uploads/2026/12/1-20261222.yaml
+- https://vpndevice.github.io/uploads/2026/12/2-20261222.yaml
+- https://vpndevice.github.io/uploads/2026/12/3-20261222.yaml
+- https://vpndevice.github.io/uploads/2026/12/4-20261222.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://vpndevice.github.io/uploads/2026/12/0-20261215.txt
-- https://vpndevice.github.io/uploads/2026/12/1-20261215.txt
-- https://vpndevice.github.io/uploads/2026/12/2-20261215.txt
-- https://vpndevice.github.io/uploads/2026/12/3-20261215.txt
-- https://vpndevice.github.io/uploads/2026/12/4-20261215.txt
+- https://vpndevice.github.io/uploads/2026/12/0-20261222.txt
+- https://vpndevice.github.io/uploads/2026/12/1-20261222.txt
+- https://vpndevice.github.io/uploads/2026/12/2-20261222.txt
+- https://vpndevice.github.io/uploads/2026/12/3-20261222.txt
+- https://vpndevice.github.io/uploads/2026/12/4-20261222.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://vpndevice.github.io/uploads/2026/12/20261215.json
+- https://vpndevice.github.io/uploads/2026/12/20261222.json
 
 ## 更多Clash节点订阅 ：
 
